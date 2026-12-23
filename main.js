@@ -10,6 +10,7 @@ console.log('Завдання 1.');
 let number = 20;
 console.log('++number:', ++number);
 console.log('--number:', --number);
+console.log('number:', number);
 let number1 = 30;
 console.log('number1++:', number1++);
 console.log('number1:', number1);
@@ -63,6 +64,7 @@ console.log('myRandom(1, 10):', myRandom);
 // TODO: normalizedName, position, hasWord, description
 console.log('Завдання 4.');
 let myProdactName = ' Сухий корм для собак та вологий корм для собак. ';
+console.log('myProdactName:', myProdactName);
 let normalizedName = myProdactName.trim();
 console.log('normalizedName:', normalizedName);
 let searchWord = 'корм';
