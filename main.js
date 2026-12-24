@@ -7,10 +7,13 @@ console.log('Домашнє завдання 14');
 
 // TODO: i
 console.log('Завдання 1.');
+console.log('Префіксний інкремент та декремент');
 let number = 20;
 console.log('++number:', ++number);
+console.log('number:', number);
 console.log('--number:', --number);
 console.log('number:', number);
+console.log('Постфіксний інкремент та декремент');
 let number1 = 30;
 console.log('number1++:', number1++);
 console.log('number1:', number1);
